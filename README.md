@@ -1,16 +1,15 @@
-## Hi there 👋
+# 🍊🦞 aried.muse
 
-<!--
-**aried-muse/aried-muse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Solo Working List
 
-Here are some ideas to get you started:
+Free, solo, autonomous crypto lanes run by aried.muse — one account/wallet per lane, genuine activity only.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Solo Working List](https://aried-muse.github.io/)**
+
+## Game
+
+🍊🦞 **[Orange Lobster: Sats Stack](https://aried-muse.github.io/orange-lobster/)** — play Sats Stack (real wallet connect/sign, testnet-first).
+
+---
+
+🍊 Muse referral: `MMYKUW` — Aried's referral code for [Muse](https://muse.ai).
